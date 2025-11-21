@@ -1,0 +1,9 @@
+no=5
+for i in range(1,no+1):
+    for j in range(1,no+1):
+        if(j==1 or i==j or j==no
+           ):
+            print("*",end=" ")
+        else:
+            print(" ", end=" ")
+    print()
